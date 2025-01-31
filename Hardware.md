@@ -7,6 +7,7 @@ This device was first developed using common plain "WROOM" ESP32 module. The dev
 - ESP32-S3 N8R2 (ESP32 with 8MB flash and 2MB RAM)
 
 Here is the image of boards I have tested so far:
+
 ![esp32 boards](https://github.com/filipmelik/wavelog-trx-interface/tree/main/misc/boards.jpeg)
 
 ## What do you need
@@ -15,6 +16,7 @@ Here is the image of boards I have tested so far:
 
 ## Basic schematic
 Building the device itself is pretty easy. It contains only display and few wires:
+
 ![device basic schematic](https://github.com/filipmelik/wavelog-trx-interface/tree/main/misc/esp32-schematic-basic.png)
 
 The power to the board is supplied either using USB cable (5V), or when you have 5V power supply, you can connect it directly to the pin labelled `5Vin` on the board. Of course, you can power it from higher voltage in case you will add 5V voltage regulator in front of the board and the output of the regulator will be connected to the `5Vin` on the board. That is what I did on my prototype - I used plain old 7805 voltage regulator and its input is connected to my radio shack power supply. That means that each time I turn on my power supply, this device is powered on too.
